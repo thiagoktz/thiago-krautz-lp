@@ -1,0 +1,149 @@
+{
+  "textos": {
+    "hero": {
+      "eyebrow": "Performance Digital",
+      "titulo": "Landing pages feitas para o tráfego pago converter.",
+      "subtitulo": "Para gestores cansados de subir campanha em LP genérica, e PMEs que querem que cada real em ads vire cliente.",
+      "cta_principal": "Pedir orçamento",
+      "cta_secundario": "Ver serviços",
+      "metrica_destaque": [
+        { "valor": "5-10 dias", "label": "do briefing ao deploy" },
+        { "valor": "+ROAS", "label": "no que importa pra agência" },
+        { "valor": "48h", "label": "para uma mini bio" }
+      ]
+    },
+    "servicos": {
+      "titulo_secao": "Três serviços. Um objetivo.",
+      "subtitulo_secao": "Tudo que sua oferta digital precisa para parar de queimar verba em tráfego.",
+      "items": [
+        {
+          "nome": "Landing Pages para Tráfego Pago",
+          "tagline": "Sua campanha merece uma LP feita pra ela.",
+          "descricao": "Uma página, uma oferta, um caminho até a conversão. Copy persuasiva, prova social bem posicionada, formulário curto, integração com seu CRM ou planilha. Pixel e GA4 configurados.",
+          "features": ["Copy focada em conversão", "Pixel + GA4 prontos", "Mobile-first real", "A/B test ready"]
+        },
+        {
+          "nome": "Websites Institucionais",
+          "tagline": "Quando você precisa mais do que uma página.",
+          "descricao": "Site completo para sua marca: home, sobre, serviços, blog, contato. Performance, SEO técnico e responsividade vêm de fábrica — não como upgrade pago.",
+          "features": ["SEO on-page incluído", "Painel para editar textos", "Blog opcional", "Score Lighthouse 90+"]
+        },
+        {
+          "nome": "Mini Bio para Instagram",
+          "tagline": "A página que faz o link da bio trabalhar.",
+          "descricao": "Aquela página única que entra no link da bio e realmente converte. Ideal para venda direta no WhatsApp, captura de lead, catálogo express ou agendamento.",
+          "features": ["Pronta em 48h", "WhatsApp direto", "Layout vertical mobile", "Edição assistida"]
+        }
+      ]
+    },
+    "para_quem": {
+      "titulo_secao": "Para quem trabalho",
+      "items": [
+        {
+          "icone": "📊",
+          "titulo": "Gestores de tráfego pago",
+          "descricao": "Você sobe campanha boa, mas a LP do cliente afoga o ROAS. Quero ser o seu fornecedor de página."
+        },
+        {
+          "icone": "🏪",
+          "titulo": "PMEs com oferta digital",
+          "descricao": "Você investe em ads, mas sente que o site não está à altura da campanha. Faço a página que vai segurar o lead."
+        },
+        {
+          "icone": "🎯",
+          "titulo": "Agências boutique",
+          "descricao": "Você quer terceirizar a parte técnica e entregar LP de qualidade pro seu cliente, com a sua marca."
+        }
+      ]
+    },
+    "processo": {
+      "titulo_secao": "Como funciona",
+      "subtitulo_secao": "Sem reuniões intermináveis. Sem briefing de 40 páginas. Sem \"vamos alinhar\".",
+      "etapas": [
+        {
+          "numero": "01",
+          "titulo": "Briefing direto",
+          "descricao": "30 minutos no WhatsApp ou call rápida. Saio com tudo que preciso para começar."
+        },
+        {
+          "numero": "02",
+          "titulo": "Estratégia + wireframe",
+          "descricao": "Mapeio a oferta, defino a estrutura da página e envio o wireframe para validação. 2-3 dias."
+        },
+        {
+          "numero": "03",
+          "titulo": "Design + desenvolvimento",
+          "descricao": "Construo a LP completa, com tracking, integrações e testes em todos os dispositivos. 5-7 dias."
+        },
+        {
+          "numero": "04",
+          "titulo": "Deploy + ajustes",
+          "descricao": "Publico no seu domínio, conecto o pixel e ajustamos juntos nos primeiros dias de campanha."
+        }
+      ]
+    },
+    "sobre": {
+      "titulo": "Quem está por trás",
+      "paragrafo_1": "Sou Thiago Krautz. Construo páginas para internet há tempo o suficiente para saber que, quando o tráfego não converte, o problema raramente está na campanha — está na página onde ela aterrissa.",
+      "paragrafo_2": "Trabalho lado a lado com gestores de tráfego pago e donos de PME que entendem que LP não é panfleto digital. É infraestrutura de vendas.",
+      "destaque": "Sua oferta merece uma página feita pra ela."
+    },
+    "depoimentos": {
+      "titulo_secao": "O que dizem",
+      "subtitulo_secao": "Resultados reais, com permissão para divulgar.",
+      "items": [
+        {
+          "texto": "Subimos uma campanha de R$ 200/dia e o CPL caiu pela metade na primeira semana com a LP nova. Não foi a campanha. Foi a página.",
+          "nome": "Marina S.",
+          "cargo_ou_contexto": "Gestora de tráfego pago"
+        },
+        {
+          "texto": "Conversão pulou de 1,2% para 4,7%. Recuperei o investimento em 3 dias e ainda vendi o triplo no primeiro mês.",
+          "nome": "Diego R.",
+          "cargo_ou_contexto": "Dono de loja de suplementos"
+        },
+        {
+          "texto": "Trabalho com o Thiago há mais de um ano. Toda vez que vou subir oferta nova pro cliente, é ele que faz a LP. Não erra.",
+          "nome": "Camila P.",
+          "cargo_ou_contexto": "Agência boutique de tráfego"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Vamos começar",
+      "titulo": "Sua próxima LP em até 7 dias.",
+      "subtitulo": "Manda o briefing pelo WhatsApp ou preenche o formulário rápido. Te respondo hoje com prazo e orçamento.",
+      "botao_principal": "Falar no WhatsApp",
+      "botao_secundario": "Preencher briefing",
+      "form": {
+        "titulo": "Briefing rápido",
+        "subtitulo": "3 campos. Resposta em até 24h.",
+        "campos": [
+          { "name": "nome", "label": "Seu nome", "type": "text", "required": true, "placeholder": "Como devo te chamar" },
+          { "name": "contato", "label": "WhatsApp ou e-mail", "type": "text", "required": true, "placeholder": "(11) 99999-9999 ou voce@email.com" },
+          { "name": "projeto", "label": "O que você precisa?", "type": "select", "required": true, "options": ["Landing Page para Tráfego Pago", "Site Institucional", "Mini Bio Instagram", "Ainda não tenho certeza"] },
+          { "name": "contexto", "label": "Conta um pouco do contexto", "type": "textarea", "required": false, "placeholder": "Oferta, público, prazo, verba de tráfego — o que ajudar." }
+        ],
+        "botao_submit": "Enviar briefing"
+      }
+    },
+    "footer": {
+      "tagline": "Performance Digital · Landing pages, sites e mini bios feitos para converter.",
+      "copyright": "© 2026 Thiago Krautz",
+      "links": [
+        { "label": "WhatsApp", "url": "https://wa.me/5500000000000" },
+        { "label": "Instagram", "url": "https://instagram.com/thiagokrautz" },
+        { "label": "LinkedIn", "url": "https://linkedin.com/in/thiagokrautz" }
+      ]
+    }
+  },
+  "meta": {
+    "title": "Landing Pages que Convertem para Tráfego Pago | Krautz",
+    "description": "Crio LPs, sites e mini bios Instagram desenhados para máxima conversão. Para gestores de tráfego pago e PMEs que transformam cliques em clientes."
+  },
+  "notes": [
+    "Depoimentos são placeholders realistas — substituir por reais antes de publicar.",
+    "Números de telefone, links de redes sociais e domínio são placeholders — substituir por reais.",
+    "Tom: técnico-direto, peer-to-peer com gestores, didático com PMEs."
+  ]
+}

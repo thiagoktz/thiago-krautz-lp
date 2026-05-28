@@ -1,0 +1,14 @@
+# macOS AppleDouble files (volume externo gera automaticamente)
+._*
+.DS_Store
+
+# Editor / OS
+*.swp
+*~
+.idea/
+.vscode/
+
+# Build / temp
+node_modules/
+dist/
+.cache/

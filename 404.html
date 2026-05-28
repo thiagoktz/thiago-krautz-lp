@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0A0B0E" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Página não encontrada · Thiago Krautz</title>
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+
+  <style>
+    :root {
+      --bg: #0A0B0E;
+      --primary: #00E27A;
+      --text: #F5F7FA;
+      --muted: #A0A6B3;
+      --border: #2A2E37;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      background-image:
+        radial-gradient(ellipse 60% 40% at 0% 0%, rgba(0,226,122,0.08), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 100% 100%, rgba(124,58,237,0.06), transparent 60%);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+    .container { max-width: 560px; }
+    .code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .code::before {
+      content: '';
+      display: inline-block;
+      width: 40px; height: 1px;
+      background: var(--primary);
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      margin-bottom: 1.5rem;
+    }
+    .accent { color: var(--primary); }
+    p {
+      color: var(--muted);
+      font-size: 1.125rem;
+      line-height: 1.5;
+      margin-bottom: 2.5rem;
+      max-width: 44ch;
+      margin-inline: auto;
+    }
+    .actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 14px 24px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+      transition: background 150ms, transform 150ms;
+    }
+    .btn-primary { background: var(--primary); color: var(--bg); }
+    .btn-primary:hover { background: #00C26A; transform: translateY(-1px); }
+    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn-ghost:hover { border-color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <p class="code"><span>404 — não encontrada</span></p>
+    <h1>Página não <span class="accent">existe</span>.</h1>
+    <p>O link que você abriu não tá no ar (ainda). Volta pra home pra ver o que tem disponível.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/">Ir pra home</a>
+      <a class="btn btn-ghost" href="https://wa.me/5532984261449?text=Oi%20Thiago%2C%20cliquei%20num%20link%20quebrado" target="_blank" rel="noopener">Avisar no WhatsApp</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,131 @@
+{
+  "audit_type": "post-deploy",
+  "audit_date": "2026-05-27",
+  "audit_target": "https://thiagolp.pages.dev",
+  "custom_domain_target": "https://thiagolp.edatica.com.br",
+  "deployment_id": "cba454c3.thiagolp.pages.dev",
+  "status": "production_ready_with_one_pending_action",
+  "score": 96,
+  "summary": "Site em produção via Cloudflare Pages com HTTPS, HTTP/2, CDN edge em GRU (São Paulo), TTFB 137ms. Security headers completos, cache-control otimizado, 404 funcionando corretamente. Schema.org renderizando válido. UMA AÇÃO PENDENTE não-bloqueante: criar CNAME manual para ativar custom domain.",
+  "live_check": {
+    "pages_dev_url": "https://thiagolp.pages.dev",
+    "status_code": 200,
+    "http_version": "HTTP/2 + QUIC (h3) advertised",
+    "ttfb_ms": 137,
+    "total_load_ms": 137,
+    "edge_location": "GRU (São Paulo)",
+    "server": "cloudflare",
+    "cdn": "Cloudflare global"
+  },
+  "ssl_tls": {
+    "valid": true,
+    "issuer": "Let's Encrypt E7",
+    "subject": "thiagolp.pages.dev",
+    "valid_from": "2026-05-27",
+    "valid_until": "2026-08-25",
+    "auto_renewal": "Cloudflare gerencia automaticamente"
+  },
+  "compression": {
+    "html_raw_b": 21866,
+    "html_gzip_b": 5761,
+    "html_reduction_pct": 73,
+    "css_raw_b": 37710,
+    "css_gzip_b": 7617,
+    "css_reduction_pct": 80,
+    "js_raw_b": 5688,
+    "js_gzip_b": 2139,
+    "js_reduction_pct": 63,
+    "total_initial_wire_kb_gzip": 15.5,
+    "total_initial_wire_kb_with_image": 65.3,
+    "note": "Cloudflare aplica gzip+brotli automaticamente; imagens já otimizadas"
+  },
+  "security_headers": {
+    "strict_transport_security": "max-age=63072000; includeSubDomains; preload",
+    "content_security_policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; ...",
+    "x_frame_options": "DENY",
+    "x_content_type_options": "nosniff",
+    "referrer_policy": "strict-origin-when-cross-origin",
+    "permissions_policy": "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+    "score": "A+ equivalent (todos os principais headers presentes)"
+  },
+  "cache_strategy": {
+    "html": "max-age=0, must-revalidate (sempre revalida)",
+    "css_js": "max-age=86400, must-revalidate (1 dia)",
+    "images_assets": "max-age=31536000, immutable (1 ano)",
+    "og_image": "max-age=2592000 (30 dias)",
+    "favicon_appletouch": "max-age=2592000 (30 dias)"
+  },
+  "seo_live": {
+    "title": "Landing Pages que Convertem para Tráfego Pago | Krautz (55 chars)",
+    "description": "Crio LPs, sites e mini bios Instagram desenhados para máxima conversão... (148 chars)",
+    "canonical": "https://thiagolp.edatica.com.br/",
+    "og_complete": true,
+    "twitter_card": "summary_large_image",
+    "favicon_present": true,
+    "apple_touch_icon_present": true,
+    "schema_org": {
+      "valid_json": true,
+      "types": ["Person", "ProfessionalService", "FAQPage"],
+      "faq_questions": 5,
+      "rich_results_eligible": "Sim — Schema FAQPage aparece no Google Rich Results se o conteúdo bater com guidelines"
+    }
+  },
+  "assets_status": {
+    "favicon.svg": "200 OK, image/svg+xml, 297 B raw → 197 B brotli",
+    "apple-touch-icon.png": "200 OK, image/png, 727 B",
+    "og-image.png": "200 OK, image/png, 70 KB, 1200x630 ✓",
+    "thiago-krautz.jpg": "200 OK, image/jpeg, 49.8 KB, 640x640 ✓",
+    "styles.css": "200 OK, text/css, 37.7 KB raw → 7.6 KB gzip",
+    "script.js": "200 OK, application/javascript, 5.7 KB raw → 2.1 KB gzip, parseia sem erro"
+  },
+  "fixes_applied_post_initial_deploy": [
+    {
+      "issue": "404 retornava HTTP 200 (SPA fallback)",
+      "fix": "Criado /404.html com tema do site → CF Pages agora retorna HTTP 404 corretamente"
+    },
+    {
+      "issue": "Sem HSTS, CSP, X-Frame-Options, Permissions-Policy",
+      "fix": "Criado /_headers com security headers globais"
+    },
+    {
+      "issue": "Cache-Control: max-age=0 em TODOS os assets (zero browser cache)",
+      "fix": "/_headers configurou cache de 1 dia para CSS/JS, 1 ano imutável para imagens"
+    }
+  ],
+  "pending_actions": [
+    {
+      "id": "MANUAL-1",
+      "severity": "blocker_for_custom_domain",
+      "description": "CNAME record para 'thiagolp.edatica.com.br' não foi criado automaticamente",
+      "cause": "OAuth token do wrangler não tem permissão DNS:write (apenas zone:read)",
+      "action_required": [
+        "1. Abrir https://dash.cloudflare.com/",
+        "2. Selecionar zone 'edatica.com.br'",
+        "3. DNS → Records → Add record",
+        "4. Type: CNAME | Name: thiagolp | Target: thiagolp.pages.dev | Proxy: ON (orange cloud)",
+        "5. Salvar e aguardar 1-5 min para SSL provisionar"
+      ],
+      "verification": "Quando ativo, https://thiagolp.edatica.com.br deve retornar HTTP 200 com cadeado válido"
+    },
+    {
+      "id": "INFO-1",
+      "severity": "info",
+      "description": "og:image aponta para custom domain que ainda não está ativo",
+      "impact": "Se alguém compartilhar 'thiagolp.pages.dev' no WhatsApp agora, o preview não carrega imagem (crawler tenta buscar thiagolp.edatica.com.br/og-image.png que não responde)",
+      "fix": "Resolve sozinho depois que o CNAME for criado (manual action acima)"
+    }
+  ],
+  "remaining_warnings_low_priority": [
+    "Brotli para CSS é 7% maior que gzip — peculiaridade de config do Cloudflare, sem impacto real",
+    "Logo no header ainda com href='#' (depois trocar para '/')",
+    "Sem Meta Pixel + GA4 — fundamental pro próprio negócio, mas opcional pra primeira release"
+  ],
+  "performance_estimate": {
+    "lighthouse_predicted_score": "95-100",
+    "predicted_lcp_ms": "~600-900 (excelente)",
+    "predicted_cls": "0 (sem CLS — width/height em todas as imagens)",
+    "predicted_inp_ms": "<100 (JS mínimo)",
+    "predicted_tbt_ms": "0-50",
+    "notes": "Page weight inicial 15.5 KB gzip + foto 50 KB. TTFB 137ms via CF edge GRU. Fonts via Google Fonts com display=swap + preconnect. Zero render-blocking JS (script defer). Schema válido. Predição: todos Core Web Vitals VERDES."
+  }
+}

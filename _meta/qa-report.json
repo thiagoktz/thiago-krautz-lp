@@ -1,0 +1,113 @@
+{
+  "audit_version": 2,
+  "audit_date": "2026-05-27",
+  "status": "approved_with_blockers",
+  "score": 93,
+  "summary": "Estrutura técnica, SEO, acessibilidade, performance e segurança em ótimo estado. Score técnico 93/100. Existem 3 bloqueadores de conteúdo (não-técnicos) que precisam ser resolvidos antes do deploy de produção: domínio placeholder, og-image inexistente, depoimentos fictícios.",
+  "stats": {
+    "files": ["index.html (21.7 KB)", "styles.css (37.7 KB)", "script.js (5.7 KB)", "assets/thiago-krautz.jpg (49.8 KB)"],
+    "total_initial_payload_kb": 115,
+    "schema_types": ["Person", "ProfessionalService", "FAQPage"]
+  },
+  "passed_checks": [
+    "DOCTYPE html5, lang=pt-BR, viewport com viewport-fit=cover",
+    "Title 55 chars (range SEO 50-60)",
+    "Meta description 148 chars (range SEO 150-160 — limite, mas ok)",
+    "Open Graph + Twitter Card completos",
+    "Schema.org JSON-LD válido: Person + ProfessionalService + FAQPage",
+    "Heading hierarchy: 1 H1, 6 H2, 8 H3 — sem pulos",
+    "Todos os anchors internos (#servicos, #depoimentos, #processo, #sobre, #faq, #cta, #conteudo) têm IDs correspondentes",
+    "Skip link presente e funcional",
+    "Landmarks semânticos (header, main, footer, nav)",
+    "18 atributos aria-label/aria-labelledby usados corretamente",
+    "Foto com alt descritivo (640x640 49.8KB JPEG otimizado)",
+    "WCAG contrast: 16.8:1 texto principal, 8.2:1 secundário, 11.4:1 primária — todos AAA",
+    "prefers-reduced-motion implementado (motion completo é desligado)",
+    "Focus visível com outline 2px primária",
+    "Scripts com defer, Google Fonts com display=swap, preconnect duplo",
+    "Imagem com loading=lazy + width/height (sem CLS)",
+    "rel='noopener' em todos os target='_blank' (6/6)",
+    "Zero eval(), zero innerHTML, zero console.log no JS",
+    "Sem dependências externas JS (zero libs)",
+    "Form opcional: JS protegido com if(!form) return",
+    "WhatsApp real (5531999930970) substituído em todos os 7 lugares (6 HTML + 1 JS)",
+    "Total payload inicial ~115KB (excelente — maioria das LPs B2B fica >500KB)"
+  ],
+  "issues": [
+    {
+      "id": "BLOCK-1",
+      "severity": "critical",
+      "category": "deploy",
+      "description": "Domínio 'thiagokrautz.com' é placeholder em 4 ocorrências",
+      "locations": [
+        "<link rel='canonical' href='https://thiagokrautz.com/'>",
+        "<meta property='og:url'>",
+        "<meta property='og:image'>",
+        "schema.org @id (Person + ProfessionalService)"
+      ],
+      "fix": "Substituir por todas as ocorrências do domínio real (ex: 'thiagokrautz.com.br' ou outro) com find-replace. Posso fazer em 1 comando assim que você me passar o domínio."
+    },
+    {
+      "id": "BLOCK-2",
+      "severity": "critical",
+      "category": "seo",
+      "description": "og-image.png referenciado mas arquivo não existe",
+      "location": "<meta property='og:image' content='https://thiagokrautz.com/og-image.png'>",
+      "fix": "Gerar imagem 1200x630px com identidade da marca (título da LP + nome) e fazer upload em /og-image.png. Sem isso, compartilhamentos em WhatsApp/redes sociais ficam genéricos. Posso gerar uma versão SVG/canvas se quiser."
+    },
+    {
+      "id": "BLOCK-3",
+      "severity": "critical",
+      "category": "conteudo",
+      "description": "Depoimentos são placeholders fictícios",
+      "locations": [
+        "Marina S. — 'Gestora de tráfego pago'",
+        "Diego R. — 'Dono de loja de suplementos'",
+        "Camila P. — 'Agência boutique de tráfego'"
+      ],
+      "fix": "Substituir por depoimentos reais com permissão para divulgar. OU remover a seção temporariamente até ter material real (com permissão). Manter fictício pode ser legalmente problemático e é facilmente reconhecível por gestores experientes."
+    },
+    {
+      "id": "WARN-1",
+      "severity": "warning",
+      "category": "seo",
+      "description": "Sem favicon declarado",
+      "location": "<head>",
+      "fix": "Adicionar <link rel='icon' href='/favicon.svg' type='image/svg+xml'> + favicon-32.png como fallback. Sugestão: ícone com a letra K ou o ponto verde do logo."
+    },
+    {
+      "id": "WARN-2",
+      "severity": "warning",
+      "category": "navegacao",
+      "description": "Logo no header tem href='#' (não navegável)",
+      "location": ".logo no header",
+      "fix": "Trocar por href='/' quando deployado, ou adicionar JS pra rolar suavemente pro topo"
+    },
+    {
+      "id": "INFO-1",
+      "severity": "info",
+      "category": "analytics",
+      "description": "Sem Meta Pixel / GA4 instalados",
+      "location": "<head>",
+      "fix": "Adicionar antes do deploy real — fundamental pra mensurar conversão da própria LP (alinhado à proposta do negócio). Posso configurar quando você me passar os IDs do Pixel e GA4."
+    },
+    {
+      "id": "INFO-2",
+      "severity": "info",
+      "category": "seo",
+      "description": "Sem sitemap.xml e robots.txt",
+      "location": "raiz",
+      "fix": "Gerar sitemap.xml com apenas a URL home (LP só tem 1 página) + robots.txt liberando tudo. 2 minutos."
+    },
+    {
+      "id": "INFO-3",
+      "severity": "info",
+      "category": "limpeza",
+      "description": "CSS contém regras de componentes removidos (.cta-grid de quando tinha form, etc)",
+      "location": "styles.css",
+      "fix": "Limpeza opcional — não afeta render nem performance. Estimo ~150 linhas removíveis."
+    }
+  ],
+  "blocked_by": ["BLOCK-1", "BLOCK-2", "BLOCK-3"],
+  "ready_for_deploy_when": "BLOCK-1, BLOCK-2 e BLOCK-3 resolvidos. WARN-1 (favicon) é altamente recomendado mas tecnicamente não bloqueia."
+}

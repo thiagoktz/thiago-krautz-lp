@@ -1,0 +1,56 @@
+{
+  "palavras_chave": {
+    "primaria": "landing page de alta conversão",
+    "secundarias": [
+      "criação de landing page",
+      "desenvolvimento de site para tráfego pago",
+      "mini bio Instagram",
+      "landing page para gestor de tráfego"
+    ],
+    "long_tail": [
+      "landing page para campanha de Meta Ads",
+      "quanto custa uma landing page profissional",
+      "site para gestor de tráfego pago",
+      "mini bio Instagram para venda direta",
+      "desenvolvimento de LP para conversão"
+    ],
+    "locais": []
+  },
+  "meta_tags": {
+    "title": "Landing Pages que Convertem para Tráfego Pago | Krautz",
+    "description": "Crio LPs, sites e mini bios Instagram desenhados para máxima conversão. Para gestores de tráfego pago e PMEs que transformam cliques em clientes.",
+    "og": {
+      "title": "Landing Pages que Convertem para Tráfego Pago | Krautz",
+      "description": "Crio LPs, sites e mini bios Instagram desenhados para máxima conversão. Para gestores de tráfego pago e PMEs.",
+      "type": "website",
+      "image": "https://thiagokrautz.com/og-image.png",
+      "url": "https://thiagokrautz.com/"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Landing Pages que Convertem | Thiago Krautz",
+      "description": "LPs, sites e mini bios para conversão real. Para gestores de tráfego pago e PMEs."
+    },
+    "canonical": "https://thiagokrautz.com/",
+    "robots": "index, follow"
+  },
+  "schema_json_ld": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Person\",\"@id\":\"https://thiagokrautz.com/#person\",\"name\":\"Thiago Krautz\",\"jobTitle\":\"Especialista em Landing Pages de Alta Conversão\",\"url\":\"https://thiagokrautz.com/\",\"sameAs\":[\"https://www.instagram.com/thiagokrautz/\",\"https://www.linkedin.com/in/thiagokrautz/\"]},{\"@type\":\"ProfessionalService\",\"@id\":\"https://thiagokrautz.com/#service\",\"name\":\"Thiago Krautz | Performance Digital\",\"description\":\"Criação de landing pages, websites e mini bios para Instagram com foco em conversão para tráfego pago.\",\"url\":\"https://thiagokrautz.com/\",\"provider\":{\"@id\":\"https://thiagokrautz.com/#person\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"Brasil\"},\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Serviços\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Landing Pages para Tráfego Pago\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Websites Institucionais\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Mini Bio para Instagram\"}}]}}]}",
+  "hreflang": [],
+  "heading_structure": {
+    "h1": "Landing pages que transformam tráfego pago em cliente.",
+    "h2s": [
+      "Serviços",
+      "Para quem trabalho",
+      "Como funciona",
+      "O que dizem",
+      "Vamos começar"
+    ]
+  },
+  "recomendacoes": [
+    "Adicionar imagem real Open Graph (1200x630px) antes do deploy",
+    "Trocar 'thiagokrautz.com' pelo domínio real e atualizar canonical/og:url/schema",
+    "Adicionar Google Search Console e enviar sitemap.xml após deploy",
+    "Considerar criar /cases com landing pages reais publicadas (gera autoridade + long-tail orgânico)",
+    "Implementar Meta Pixel + GA4 para mensurar a conversão da própria LP"
+  ]
+}

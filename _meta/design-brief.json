@@ -1,0 +1,52 @@
+{
+  "design_brief": {
+    "conceito": "Estética dark-performance: fala a linguagem nativa do gestor de tráfego (que vive em dashboards escuros de Meta Ads e Looker) e comunica 'conversão' visualmente através do verde-performance. Tipografia geométrica (Space Grotesk) + Inter para legibilidade B2B. Detalhes em mono (JetBrains) para métricas e código — reforçam o posicionamento técnico. Densidade média-baixa, muito respiro, hierarquia tipográfica forte. Anti-genérico: zero gradientes saturados, zero ilustrações 'isométricas', zero stock-photo de aperto-de-mão.",
+    "personalidade": ["técnico", "performante", "confiável", "direto", "moderno"],
+    "cores": {
+      "primaria": "#00E27A",
+      "primaria_hover": "#00C26A",
+      "secundaria": "#7C3AED",
+      "acento": "#00E27A",
+      "fundo": "#0A0B0E",
+      "fundo_alternativo": "#15171C",
+      "fundo_elevado": "#1C1F26",
+      "texto_principal": "#F5F7FA",
+      "texto_secundario": "#A0A6B3",
+      "texto_muted": "#6B7280",
+      "texto_invertido": "#0A0B0E",
+      "borda": "#2A2E37",
+      "borda_sutil": "#1C1F26",
+      "sucesso": "#00E27A",
+      "erro": "#FF5470",
+      "aviso": "#FFB547",
+      "ratios_contraste": {
+        "texto_no_fundo": "16.8:1",
+        "texto_secundario_no_fundo": "8.2:1",
+        "primaria_no_fundo": "11.4:1"
+      }
+    },
+    "tipografia": {
+      "fonte_titulo": {
+        "familia": "Space Grotesk",
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap",
+        "pesos": [400, 500, 600, 700],
+        "caracteristica": "Geométrica, contemporânea, com personalidade — comunica tech sem ser fria"
+      },
+      "fonte_corpo": {
+        "familia": "Inter",
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap",
+        "pesos": [400, 500, 600],
+        "caracteristica": "Neutra, hiperlegível, padrão da indústria SaaS"
+      },
+      "fonte_mono": {
+        "familia": "JetBrains Mono",
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap",
+        "pesos": [400, 500],
+        "caracteristica": "Para métricas, números, badges 'code-like' — reforço técnico"
+      }
+    },
+    "estilo_preferido": "tecnológico",
+    "densidade": "média-baixa",
+    "css_variables_block": ":root contendo todos os tokens — gerado no styles.css"
+  }
+}
